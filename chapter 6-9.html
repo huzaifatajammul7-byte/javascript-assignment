@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>infinix</title>
+    <style>
+        Nav {
+            background-color: black;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        Nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        Nav ul li a {
+            text-decoration: none;
+            color: white;
+            display: block;
+            padding: 10px 15px;
+            font-size: 20px;
+        }
+
+        a {
+            position: relative;
+            text-decoration: none;
+            color: #F8F9FF;
+            padding-bottom: 5px;
+        }
+
+        a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background-color: #AC6CFF;
+            transition: width 0.4s ease;
+        }
+
+        a:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+     <nav>
+        <ul>
+            <li><a href="index.html">Chapter 6 - 9</a></li>
+            <li><a href="chapter 10-11.html">Chapter 10 - 11</a></li>
+        </ul>
+    </nav>
+
+    <script>
+
+        let number = prompt('enter your number');
+
+        let result = number * 2;
+
+        alert("Number: " + number);
+
+        alert("Result after multiplication: " + result);
+
+        let a = prompt('enter your number');
+        b = prompt('enter your number');
+        let result1 = --a - --b + ++b + b--;
+        alert("Final Values:" + ",a =" + a + ",b =" + b)
+        alert("result = " + result1);
+
+        let userName = prompt("Enter your name:");
+        alert("Hello " + userName + "! Welcome to our page.");
+
+        let num = prompt("Enter a number for multiplication");
+        if (num === "") {
+            num = num
+        } else {
+            num = num
+        }
+        let table = "";
+        for (let i = 1; i <= 10; i++) {
+            table += num + " x " + i + " = " + (num * i) + "\n";
+        }
+        alert("Multiplication Table of " + num + ":\n" + table);
+
+        let subject1 = prompt("Enter name of Subject 1:");
+        let subject2 = prompt("Enter name of Subject 2:");
+        let subject3 = prompt("Enter name of Subject 3:");
+
+        let totalMarks = 100;
+
+        let obtainedMarks1 = Number(prompt("Enter obtained marks for " + subject1 + ":"));
+        let obtainedMarks2 = Number(prompt("Enter obtained marks for " + subject2 + ":"));
+        let obtainedMarks3 = Number(prompt("Enter obtained marks for " + subject3 + ":"));
+
+        let totalObtained = obtainedMarks1 + obtainedMarks2 + obtainedMarks3;
+        let percentage = (totalObtained / (totalMarks * 3)) * 100;
+
+        alert('I have' + " " + (obtainedMarks1 / totalMarks) * 100 + " " + "percentage in " + subject1);
+        alert('I have' + " " + (obtainedMarks1 / totalMarks) * 100 + " " + "percentage in " + subject2);
+        alert('I have' + " " + (obtainedMarks1 / totalMarks) * 100 + " " + "percentage in " + subject3);
+        alert("Total percentage =" + percentage + "%");
+    </script>
+</body>
+
+</html>
